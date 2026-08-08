@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TURTLE GP — Self-Hosted Game Server Panel</title>
+  <meta name="description" content="TURTLE GP is a modern, self-hosted game server management panel. Deploy, run, and monitor your game servers from a single dashboard.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-nav" id="siteNav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v12l8 4 8-4V6l-8-4Z"/><path d="M12 22V12M4 6l8 4m0 0 8-4"/></svg>
+        </span>
+        <span class="brand-name">TURTLE&nbsp;GP</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#games">Games</a>
+        <a href="#architecture">Architecture</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="#" id="navDocsLink">Documentation</a>
+        <a class="btn btn-primary" href="#" id="navPanelLink">Open Panel</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile" hidden>
+      <a href="#features">Features</a>
+      <a href="#games">Games</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#faq">FAQ</a>
+      <a href="#" id="mobileDocsLink">Documentation</a>
+      <a href="#" id="mobilePanelLink">Open Panel</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="glow glow-a"></div>
+        <div class="glow glow-b"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          Self-hosted · Open panel
+        </div>
+        <h1 class="hero-title">
+          Your game servers,<br>
+          <span class="gradient-text">one control panel.</span>
+        </h1>
+        <p class="hero-sub">
+          TURTLE GP gives you a modern dashboard to deploy, start, stop, monitor, and manage
+          game servers — backed by a lightweight agent that runs right on your machines.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#" id="heroPanelLink">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            Open the Panel
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">
+            Explore features
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-value">19+</div><div class="stat-label">database tables</div></div>
+          <div class="stat"><div class="stat-value">6</div><div class="stat-label">bundled Java versions</div></div>
+          <div class="stat"><div class="stat-value">Real-time</div><div class="stat-label">console &amp; metrics</div></div>
+          <div class="stat"><div class="stat-value">SQLite / MySQL</div><div class="stat-label">storage options</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Features</span>
+          <h2 class="section-title">Everything you need to run game servers</h2>
+          <p class="section-sub">A complete control plane with a lightweight agent on your game machines.</p>
+        </div>
+        <div class="features-grid">
+          <div class="card">
+            <div class="card-icon" data-accent="indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg></div>
+            <h3>Multi-server management</h3>
+            <p>Deploy, start, stop, and monitor any number of servers from one dashboard, across many machines.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="emerald"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Live console</h3>
+            <p>Stream server output in real time over WebSocket and send commands directly from your browser.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 012-2h4l2 2h8a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg></div>
+            <h3>Built-in file manager</h3>
+            <p>Browse, edit, upload, and download server files with a drag-and-drop interface or over SFTP.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+            <h3>Automated backups</h3>
+            <p>Create, restore, download, and schedule backups of your worlds and server files.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <h3>Scheduled tasks</h3>
+            <p>Set cron schedules to automatically start, stop, or restart servers without touching anything.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="rose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg></div>
+            <h3>Real-time monitoring</h3>
+            <p>Live CPU, RAM, disk, and uptime tracking with resource-limit enforcement per server.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="cyan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <h3>Subusers &amp; roles</h3>
+            <p>Admin and user roles with per-server subusers, granular permissions, and full audit logging.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="lime"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <h3>Plugin &amp; mod manager</h3>
+            <p>Search and install Minecraft plugins from Modrinth, Hangar, and Spigot right from the panel.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" data-accent="indigo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12L6 8M2 12l4 4M22 12l-4-4m4 4l-4 4"/><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/></svg></div>
+            <h3>Support &amp; requests</h3>
+            <p>Built-in ticket and support system so users can request servers and get help from admins.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games -->
+    <section class="section section-alt" id="games">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Game support</span>
+          <h2 class="section-title">Java and SteamCMD, out of the box</h2>
+          <p class="section-sub">Bundled Java versions (8 → 26) and SteamCMD integration cover a huge catalog of games.</p>
+        </div>
+        <div class="games-grid">
+          <div class="game-chip"><span class="game-dot" data-accent="indigo"></span>Minecraft (Paper, Purpur, Spigot, vanilla, Forge, Fabric, proxies)</div>
+          <div class="game-chip"><span class="game-dot" data-accent="emerald"></span>SteamCMD games — auto-install &amp; update</div>
+          <div class="game-chip"><span class="game-dot" data-accent="amber"></span>Any custom startup command</div>
+          <div class="game-chip"><span class="game-dot" data-accent="blue"></span>Auto Java download for any installed version</div>
+        </div>
+        <div class="cta-band">
+          <div>
+            <h3>Ready to take control?</h3>
+            <p>Install TURTLE GP on your own server in minutes.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="#" id="ctaPanelLink">Get started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture -->
+    <section class="section" id="architecture">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Architecture</span>
+          <h2 class="section-title">Panel + Wings = full control</h2>
+          <p class="section-sub">Two components that talk over a secure WebSocket connection.</p>
+        </div>
+        <div class="arch-diagram">
+          <div class="arch-node">
+            <div class="arch-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><line x1="7" y1="7.5" x2="7.01" y2="7.5"/><line x1="7" y1="16.5" x2="7.01" y2="16.5"/></svg></div>
+            <h3>Panel</h3>
+            <p>The web dashboard and REST API. Hosts the UI, manages users, nodes, and scheduling.</p>
+            <ul class="arch-points">
+              <li>React + Vite frontend</li>
+              <li>Express + TypeScript API</li>
+              <li>SQLite or MySQL storage</li>
+            </ul>
+          </div>
+          <div class="arch-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"/><polyline points="14 6 20 12 14 18"/></svg>
+            <span>WebSocket + HTTPS</span>
+          </div>
+          <div class="arch-node">
+            <div class="arch-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Wings (Daemon)</h3>
+            <p>The lightweight agent on each game machine. Runs processes, streams stats, serves files.</p>
+            <ul class="arch-points">
+              <li>Process manager with watchdog</li>
+              <li>Built-in SFTP server</li>
+              <li>CPU / RAM limit enforcement</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is TURTLE GP free and self-hosted?</summary>
+            <p>Yes. TURTLE GP is designed to be self-hosted on your own hardware or VPS. You keep full control of your data and game servers.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I run multiple machines?</summary>
+            <p>Yes. Install the Wings daemon on any machine and register it as a node. One panel can manage as many nodes as you like, each with its own token.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which games are supported?</summary>
+            <p>Minecraft in many flavors out of the box, plus any game that can be installed through SteamCMD, and anything you can launch with a custom startup command.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does it need a database server?</summary>
+            <p>No. SQLite is the zero-config default. If you prefer MySQL/MariaDB, you can switch at install time and the schema is created for you automatically.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I manage files?</summary>
+            <p>Use the built-in web file manager for quick edits and uploads, or connect over SFTP for bulk operations.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v12l8 4 8-4V6l-8-4Z"/><path d="M12 22V12M4 6l8 4m0 0 8-4"/></svg>
+        </span>
+        <span class="brand-name">TURTLE&nbsp;GP</span>
+        <p>Self-hosted game server management panel.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#games">Games</a>
+        <a href="#architecture">Architecture</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#" id="footerDocsLink">Documentation</a>
+        <a href="#" id="footerPanelLink">Open Panel</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>TURTLE GP v2.1.0</span>
+      <span>Hosted with &lt;3 on your own hardware</span>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
