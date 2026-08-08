@@ -132,6 +132,7 @@ code {
   cursor: pointer;
 }
 
+.nav-mobile[hidden] { display: none; }
 .nav-mobile {
   display: flex;
   flex-direction: column;
