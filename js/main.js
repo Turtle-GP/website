@@ -41,14 +41,10 @@
     }
   }
 
-  var panelUrl = window.PANEL_URL || '';
   var docsUrl = window.DOCS_URL || '';
   var ghUrl = window.GITHUB_URL || '';
 
-  ['navPanelLink', 'heroPanelLink', 'ctaPanelLink', 'footerPanelLink', 'footerPanelLink2', 'mobilePanelLink'].forEach(function (id) {
-    setLink(id, panelUrl);
-  });
-  ['navDocsLink', 'footerDocsLink', 'footerDocsLink2', 'mobileDocsLink'].forEach(function (id) {
+  ['navDocsLink', 'footerDocsLink', 'footerDocsLink2', 'mobileDocsLink', 'ctaPanelLink'].forEach(function (id) {
     setLink(id, docsUrl);
   });
   setLink('ghLink', ghUrl);
